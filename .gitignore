@@ -30,6 +30,8 @@ results/*
 !results/report/
 !results/report3/
 !results/report4/
+!results/report5/
+!results/field/
 !results/agent/
 !results/fmcs_v2/
 results/fmcs_v2/*

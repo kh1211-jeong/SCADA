@@ -1,0 +1,42 @@
+type,name,target,minutes,detected,delay_min,peak,top_nodes,top1,top3,near,alarm_minutes
+ct_drift,계기용 변류기 비율 오차(전류 측정값 서서히 증가),VCB_3F11C4,90,True,16.0,430.6,"['VCB_3F11C4', 'BTR_3U11B', 'GCB_3U11B']",True,True,True,80.0
+ct_drift,계기용 변류기 비율 오차(전류 측정값 서서히 증가),ACB_3F13A1,90,True,16.0,670.6,"['ACB_3F13A1', 'BTR_3U11B', 'GCB_3U11B']",True,True,True,81.0
+ct_drift,계기용 변류기 비율 오차(전류 측정값 서서히 증가),GCB_3F12B,90,False,,,,,,,
+ct_drift,계기용 변류기 비율 오차(전류 측정값 서서히 증가),ACB_3F11A4,90,True,15.0,359.4,"['ACB_3F11A4', 'BTR_3U11B', 'LTR_3F11A4']",True,True,True,81.0
+pt_drift,계기용 변압기 비율 오차(전압 측정값 서서히 변화),ACB_3F11C4,120,False,,,,,,,
+pt_drift,계기용 변압기 비율 오차(전압 측정값 서서히 변화),GCB_3U11A,120,False,,,,,,,
+pt_drift,계기용 변압기 비율 오차(전압 측정값 서서히 변화),ACB_3F12C3,120,False,,,,,,,
+pt_drift,계기용 변압기 비율 오차(전압 측정값 서서히 변화),VCB_3F12C2,120,False,,,,,,,
+sensor_stuck,측정값 고착(값이 변하지 않음),VCB_3F14A1,60,False,,,,,,,
+sensor_stuck,측정값 고착(값이 변하지 않음),ACB_3F13A1,60,False,,,,,,,
+sensor_stuck,측정값 고착(값이 변하지 않음),GCB_3F14B,60,False,,,,,,,
+sensor_stuck,측정값 고착(값이 변하지 않음),ACB_3U11A1,60,False,,,,,,,
+spike_burst,전류 순간 급등 반복,ACB_3F12C4,8,True,5.0,388.1,"['ACB_3F12C4', 'LTR_3F12C4', 'GCB_3F15B']",True,True,True,10.0
+spike_burst,전류 순간 급등 반복,VCB_3F14A1,8,True,5.0,605.8,"['VCB_3F14A1', 'GCB_3U11B', 'BTR_3U11A']",True,True,True,11.0
+spike_burst,전류 순간 급등 반복,ACB_3F14C2,8,True,5.0,347.3,"['ACB_3F14C2', 'VCB_3F11A4', 'VCB_3F14A3']",True,True,True,9.0
+spike_burst,전류 순간 급등 반복,ACB_3F15C3,8,True,5.0,412.1,"['ACB_3F15C3', 'LTR_3F15C3', 'GCB_3U11B']",True,True,True,10.0
+pf_sign_flip,역률 부호 반전(결선·설정 오류),BTR_3U11A,60,True,4.0,809.7,"['BTR_3U11A', 'BTR_3U11B', 'GCB_3U11B']",True,True,True,64.0
+pf_sign_flip,역률 부호 반전(결선·설정 오류),VCB_3F15A3,60,True,3.0,1492.9,"['VCB_3F15A3', 'GCB_3F14A', 'BTR_3U11B']",True,True,True,66.0
+pf_sign_flip,역률 부호 반전(결선·설정 오류),GCB_3F14A,60,True,3.0,1257.1,"['GCB_3F14A', 'BTR_3F14A', 'VCB_3F15A2']",True,True,True,65.0
+pf_sign_flip,역률 부호 반전(결선·설정 오류),VCB_3F13C1,60,True,3.0,399.4,"['VCB_3F13C1', 'ACB_3F13A2', 'ACB_3F15A5']",True,True,True,64.0
+meter_offset,전력량계 치우침(하위 합계와 불일치),ACB_3F11C1,90,True,3.0,2016.5,"['ACB_3F11C1', 'VCB_3F11C1', 'ACB_3F15A2']",True,True,True,95.0
+meter_offset,전력량계 치우침(하위 합계와 불일치),ACB_3F15C2,90,True,3.0,2047.8,"['VCB_3F15C2', 'ACB_3F15C2', 'VCB_3F15C1']",False,True,True,95.0
+meter_offset,전력량계 치우침(하위 합계와 불일치),ACB_3F12A6,90,True,3.0,1076.6,"['VCB_3F12A6', 'ACB_3F12A6', 'LTR_3F12A6']",False,True,True,95.0
+meter_offset,전력량계 치우침(하위 합계와 불일치),ACB_3F12A1,90,True,4.0,935.8,"['ACB_3F12A1', 'VCB_3F12A1', 'BTR_3U11B']",True,True,True,93.0
+hidden_load,계량되지 않는 부하·누설,VCB_3F14A1,120,False,,,,,,,
+hidden_load,계량되지 않는 부하·누설,VCB_3F12C2,120,True,6.0,670.6,"['VCB_3F12C2', 'BTR_3U11B', 'VCB_3F15A6']",True,True,True,121.0
+hidden_load,계량되지 않는 부하·누설,VCB_3F15C3,120,True,6.0,493.8,"['VCB_3F15C3', 'VCB_3F13A4', 'GCB_3U11B']",True,True,True,120.0
+hidden_load,계량되지 않는 부하·누설,VCB_3F15C2,120,True,5.0,1190.7,"['VCB_3F15C2', 'ACB_3F15A6', 'BTR_3U11B']",True,True,True,123.0
+ltr_overheat,저압 변압기 냉각 이상(과열),LTR_3F15A5,150,False,,,,,,,
+ltr_overheat,저압 변압기 냉각 이상(과열),LTR_3U11C1,150,False,,,,,,,
+ltr_overheat,저압 변압기 냉각 이상(과열),LTR_3U11A1,150,False,,,,,,,
+ltr_overheat,저압 변압기 냉각 이상(과열),LTR_3F14C4,150,False,,,,,,,
+oltc_hunting,변압기 탭 절환기 반복 동작(헌팅),BTR_3F12A,90,False,,,,,,,
+oltc_hunting,변압기 탭 절환기 반복 동작(헌팅),BTR_3F14A,90,False,,,,,,,
+oltc_hunting,변압기 탭 절환기 반복 동작(헌팅),BTR_3F11A,90,False,,,,,,,
+oltc_hunting,변압기 탭 절환기 반복 동작(헌팅),BTR_3U11B,90,True,8.0,246.7,"['BTR_3U11B', 'MAIN_3U11B', 'VCB_3F14A4']",True,True,True,4.0
+voltage_sag,154kV 수전 순간 전압 강하,BUS_154kV,1,True,3.0,1562.2,"['BTR_3U11B', 'MAIN_3U11B', 'VCB_3F12A6']",False,False,True,7.0
+comm_loss,통신 두절(측정값 수신 안 됨),ACB_3F14A4,30,True,11.0,508.6,"['VCB_3F14A4', 'ACB_3F13A3', 'VCB_3F13A3']",False,False,True,20.0
+comm_loss,통신 두절(측정값 수신 안 됨),VCB_3F14A3,30,True,14.0,213.6,"['VCB_3F14A3', 'MAIN_3F14A', 'BTR_3U11A']",True,True,True,10.0
+comm_loss,통신 두절(측정값 수신 안 됨),BTR_3F14A,30,False,,,,,,,
+comm_loss,통신 두절(측정값 수신 안 됨),ACB_3F13A1,30,True,17.0,248.2,"['VCB_3F13A1', 'ACB_3F14A4', 'BTR_3U11A']",False,False,True,18.0

@@ -207,9 +207,11 @@ class Engine:
     def reset_events(self):
         with self.lock:
             self.sc.events = [e for e in self.sc.events if e['end'] < self.t]
-            for sw, i in self.plant.sw_idx.items():
-                if self.sim.state[i] != self.plant.normal_state[i]:
-                    self.switch(sw, bool(self.plant.normal_state[i]), who='운영자(평상 복귀)')
+            # 평상 복귀 = 무정전 절체 순서: 평상시 닫혀 있어야 할 것을 먼저 투입(연계로 공급 중이면 잠깐 병렬) → 그다음 연계 개방.
+            # 개방을 먼저 하면 연계로 살던 구간이 정전되고, 투입을 먼저 하되 인터록에 막히면 주 차단기가 열린 채 남는다(검증에서 발견).
+            off = [(sw, i) for sw, i in self.plant.sw_idx.items() if self.sim.state[i] != self.plant.normal_state[i]]
+            for sw, i in sorted(off, key=lambda x: -int(self.plant.normal_state[x[1]])):
+                self.switch(sw, bool(self.plant.normal_state[i]), who='운영자(평상 복귀)', force_parallel=True)
 
     def _notify(self, kind, obj):
         for f in self.listeners:
@@ -248,7 +250,7 @@ class Engine:
                 n = s.rsplit('_', 1)[0]
                 if len(self.rows) > 1 and n in self.plant.sw_idx:
                     prev = self.rows[-2][1].get(s)
-                    if prev is not None and not np.isnan(prev) and round(prev) != round(row[s]):
+                    if prev is not None and not np.isnan(prev) and not np.isnan(row[s]) and round(prev) != round(row[s]):   # 통신 두절(NaN)은 개폐로 보지 않음
                         self.last_change[n] = self.minute
             self._detect(ts)
 
